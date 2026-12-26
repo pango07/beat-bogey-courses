@@ -1,0 +1,19 @@
+# Beat Bogey courses
+
+5,778 US golf courses for [Beat Bogey](https://github.com/pango07/beat-bogey), the free golf GPS. One archive a state.
+
+You don't need to download anything by hand. In the app's folder, run:
+
+```
+npm run courses -- CA
+```
+
+- `CA.tar.gz` and the rest: one JSON file a course, with its yardages, greens, 3D ground and trees. The [format](https://github.com/pango07/beat-bogey/blob/main/docs/COURSE_FORMAT.md) is written down.
+- `catalog.json`: every course in here.
+- `waiting.json`: courses that aren't ready, and what the map is missing.
+
+Course missing or wrong? [Fix it on OpenStreetMap](https://github.com/pango07/beat-bogey/blob/main/CONTRIBUTING.md#fix-or-add-a-course) and it goes in the next build. Always check the card on the first tee.
+
+## License
+
+[Open Database License](LICENSE). Use it for anything, keep the credit, and share your changes the same way. © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Heights: U.S. Geological Survey. Trees: Meta and World Resources Institute, CC BY 4.0. [Full credits](DATA-LICENSE.md).
