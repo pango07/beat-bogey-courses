@@ -21,8 +21,12 @@ You can copy, change and share them, for money or not. In return:
 | What | Source | Terms |
 | --- | --- | --- |
 | Course shapes, pars, hole numbers | © OpenStreetMap contributors, some of it by way of [Overture Maps](https://overturemaps.org) | ODbL 1.0 |
-| Ground and green heights | U.S. Geological Survey, 3D Elevation Program | Public domain |
+| Holes, tees, fairways and water at Newport Beach Golf Course | Drawn by hand from U.S. Department of Agriculture aerial photos (NAIP) and U.S. Geological Survey terrain | Photos and terrain are public domain. The drawing is ODbL 1.0, like the rest |
+| Ground and green heights, US | U.S. Geological Survey, 3D Elevation Program | Public domain |
+| Ground and green heights, Canada | Natural Resources Canada, High Resolution Digital Elevation Model | Contains information licensed under the [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada) |
+| Ground and green heights, New Zealand | Land Information New Zealand, 1 m elevation | Sourced from the LINZ Data Service and licensed for reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| The land around, Canada and New Zealand | Copernicus DEM GLO-30 | © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA; all rights reserved |
 | Trees in library courses | Canopy height map v2 by Meta and the World Resources Institute | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Tree tops were picked out of the map and thinned. |
 | Trees in `public/scenes` | U.S. Geological Survey laser surveys | Public domain |
 
-Pars and lengths come from the map, not from the clubs. They can be wrong.
+Pars and lengths come from the map, not from the clubs. They can be wrong. At Newport Beach Golf Course, par and stroke index are the scorecard's.

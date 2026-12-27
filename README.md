@@ -1,6 +1,6 @@
 # Beat Bogey courses
 
-5,778 US golf courses for [Beat Bogey](https://github.com/pango07/beat-bogey), the free golf GPS. One archive a state.
+6,519 golf courses for [Beat Bogey](https://github.com/pango07/beat-bogey), the free golf GPS: 5,778 in the US, 515 in Canada and 226 in New Zealand. One archive a state or province, and `NZ` for New Zealand.
 
 You don't need to download anything by hand. In the app's folder, run:
 
@@ -16,4 +16,4 @@ Course missing or wrong? [Fix it on OpenStreetMap](https://github.com/pango07/be
 
 ## License
 
-[Open Database License](LICENSE). Use it for anything, keep the credit, and share your changes the same way. © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Heights: U.S. Geological Survey. Trees: Meta and World Resources Institute, CC BY 4.0. [Full credits](DATA-LICENSE.md).
+[Open Database License](LICENSE). Use it for anything, keep the credit, and share your changes the same way. © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Heights: U.S. Geological Survey, Natural Resources Canada, Land Information New Zealand and Copernicus. Trees: Meta and World Resources Institute, CC BY 4.0. [Full credits](DATA-LICENSE.md).
