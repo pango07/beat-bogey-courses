@@ -1,6 +1,6 @@
 # Beat Bogey courses
 
-6,519 golf courses for [Beat Bogey](https://github.com/pango07/beat-bogey), the free golf GPS: 5,778 in the US, 515 in Canada and 226 in New Zealand. One archive a state or province, and `NZ` for New Zealand.
+9,153 golf courses for [Beat Bogey](https://github.com/pango07/beat-bogey), the free golf GPS: 8,074 in the US, 782 in Canada and 297 in New Zealand. Archives by state or province, and `NZ` for New Zealand.
 
 You don't need to download anything by hand. In the app's folder, run:
 
@@ -8,7 +8,8 @@ You don't need to download anything by hand. In the app's folder, run:
 npm run courses -- CA
 ```
 
-- `CA.tar.gz` and the rest: one JSON file a course, with its yardages, greens, 3D ground and trees. The [format](https://github.com/pango07/beat-bogey/blob/main/docs/COURSE_FORMAT.md) is written down.
+- `CA.tar.gz` and the rest: one JSON file a course, with its yardages, greens, 3D ground and trees. The [format](https://github.com/pango07/beat-bogey/blob/main/docs/COURSE_FORMAT.md) is written down. `CA-2.tar.gz` holds what was added or changed after `CA.tar.gz`, and so on.
+- Some courses go without something, like a green's outline or a par the map doesn't have. The last part of their line in `catalog.json` says what.
 - `catalog.json`: every course in here.
 - `waiting.json`: courses that aren't ready, and what the map is missing.
 
